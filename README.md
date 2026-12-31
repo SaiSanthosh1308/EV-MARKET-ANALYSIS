@@ -3,7 +3,7 @@
 An end-to-end data analytics project exploring what drives electric vehicle
 prices, sales and adoption, now and in the projected future. 🌍
 
-🔗 **Live dashboard:** https://saisanthosh1308.github.io/ev-market-analysis/
+🔗 **Live dashboard:** https://saisanthosh1308.github.io/EV-MARKET-ANALYSIS/
 📓 **Analysis notebook:** [EV_Market_Analysis.ipynb](EV_Market_Analysis.ipynb)
 📄 **Notebook as report:** [EV_Market_Analysis.html](EV_Market_Analysis.html)
 
